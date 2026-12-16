@@ -1,0 +1,9 @@
+{
+  "name": "bwoods43/umd_cmns",
+  "description": "Custom functionality used for UMD CMNS",
+  "type": "drupal-module",
+  "license": "GPL-2.0-or-later",
+  "require": {
+    "drupal/core": "^10 || ^11"
+  }
+}
